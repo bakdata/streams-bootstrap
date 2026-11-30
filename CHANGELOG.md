@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file.
 
+## [7.7.0](https://github.com/bakdata/streams-bootstrap/tree/7.7.0) - 2026-11-30
+### What's changed
+
+* Bump com.bakdata.kafka:large-message-bom from 4.0.0 to 5.0.0 by @dependabot[bot] in [#509](https://github.com/bakdata/streams-bootstrap/pull/509)
+
+
+**Full Changelog**: https://github.com/bakdata/streams-bootstrap/compare/7.6.0...7.7.0
+
 ## [7.6.0](https://github.com/bakdata/streams-bootstrap/tree/7.6.0) - 2026-11-18
 ### What's changed
 
