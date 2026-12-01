@@ -11,7 +11,7 @@ on:
 jobs:
   build-and-publish:
     name: Java Gradle
-    uses: bakdata/ci-templates/.github/workflows/java-gradle-library.yaml@dcb4d9d45060d891da1bc59f0657dceec112527c # https://github.com/bakdata/ci-templates/releases/tag/2.3.0
+    uses: bakdata/ci-templates/.github/workflows/java-gradle-library.yaml@d4b414fa01ccb791d149cdd292055cece19785a5 # https://github.com/bakdata/ci-templates/releases/tag/3.1.0
     secrets:
       sonar-token: ${{ secrets.SONARCLOUD_TOKEN }}
       sonar-organization: ${{ secrets.SONARCLOUD_ORGANIZATION }}

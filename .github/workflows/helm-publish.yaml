@@ -16,10 +16,10 @@ jobs:
       version: ${{ steps.get-version.outputs.version }}
     steps:
       - name: Check out repository
-        uses: bakdata/ci-templates/actions/checkout@dcb4d9d45060d891da1bc59f0657dceec112527c # https://github.com/bakdata/ci-templates/releases/tag/2.3.0
+        uses: bakdata/ci-templates/actions/checkout@d4b414fa01ccb791d149cdd292055cece19785a5 # https://github.com/bakdata/ci-templates/releases/tag/3.1.0
 
       - name: Set up Gradle with version ${{ inputs.gradle-version }}
-        uses: bakdata/ci-templates/actions/java-gradle-setup@dcb4d9d45060d891da1bc59f0657dceec112527c # https://github.com/bakdata/ci-templates/releases/tag/2.3.0
+        uses: bakdata/ci-templates/actions/java-gradle-setup@d4b414fa01ccb791d149cdd292055cece19785a5 # https://github.com/bakdata/ci-templates/releases/tag/3.1.0
         with:
           gradle-cache-read-only: "true"
 
@@ -33,7 +33,7 @@ jobs:
 
   helm-publish:
     name: Publish Helm chart
-    uses: bakdata/ci-templates/.github/workflows/helm-multi-release.yaml@dcb4d9d45060d891da1bc59f0657dceec112527c # https://github.com/bakdata/ci-templates/releases/tag/2.3.0
+    uses: bakdata/ci-templates/.github/workflows/helm-multi-release.yaml@d4b414fa01ccb791d149cdd292055cece19785a5 # https://github.com/bakdata/ci-templates/releases/tag/3.1.0
     needs: get-gradle-version
     concurrency:
       group: ${{ github.repository }}-helm-publish-gh-pages

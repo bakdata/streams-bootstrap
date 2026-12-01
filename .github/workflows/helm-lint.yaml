@@ -12,6 +12,6 @@ jobs:
     runs-on: ubuntu-22.04
     steps:
       - name: Lint Helm chart
-        uses: bakdata/ci-templates/actions/helm-lint@dcb4d9d45060d891da1bc59f0657dceec112527c # https://github.com/bakdata/ci-templates/releases/tag/2.3.0
+        uses: bakdata/ci-templates/actions/helm-lint@d4b414fa01ccb791d149cdd292055cece19785a5 # https://github.com/bakdata/ci-templates/releases/tag/3.1.0
         with:
           lint-config-path: ".github/lint-config.yaml"
