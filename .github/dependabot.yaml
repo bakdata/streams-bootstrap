@@ -80,7 +80,9 @@ updates:
         - "bakdata/ci-templates*"
     multi-ecosystem-group: "build"
   - package-ecosystem: "github-actions"
-    directory: "/"
+    directories:
+      - "/"
+      - "/.github/actions/*"
     schedule:
       interval: "monthly"
     cooldown:
